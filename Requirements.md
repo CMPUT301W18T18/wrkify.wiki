@@ -42,14 +42,7 @@
 - user sees task title, description, status, and lowest bid
 - user can return to previous screen
 
-### 06 task status
-| actor | trigger | precondition | postcondition |
-|-------|---------|--------------|---------------|
-| none | none | status is valid | status is valid |
-
-- the task is one of requested, bidded, assigned, or done.
-
-### 07 create profile
+### 06 create profile
 | actor | trigger | precondition | postcondition |
 |-------|---------|--------------|---------------|
 | any | app is first opened | username is not taken | user can log in |
@@ -57,3 +50,42 @@
 - user enters username and contact information
 - user is taken to main screen of app
 
+### 07 edit profile
+| actor | trigger | precondition | postcondition |
+|-------|---------|--------------|---------------|
+| any | user selects edit profile | user has a profile |  |
+
+- user edits profile
+- profile now shows new info
+
+### 08 view profile
+| actor | trigger | precondition | postcondition |
+|-------|---------|--------------|---------------|
+| any | user selects a username | username is valid | none
+
+- users sees the username along with the corresponding contact information
+
+### 09 search
+| actor | trigger | precondition | postcondition |
+|-------|---------|--------------|---------------|
+| task provider | task provider selects search | task provider knows search terms | the search results are displayed |
+
+- user enters search terms
+- a sorted list of tasks is displayed all with status requested or bidded
+- each task shows title and a status with the option to display more info
+
+### 10 bid
+| actor | trigger | precondition | postcondition |
+|-------|---------|--------------|---------------|
+| task provider | task provider selects bid | bid is smaller than current bid | bid is the new bid on task |
+
+- task provider enters a price
+- task provider is prompted for confirmation
+- bid is set for task
+
+### 11 show bidded tasks
+| actor | trigger | precondition | postcondition |
+|-------|---------|--------------|---------------|
+| task provider | tbd | none | none |
+
+- task provider is show all tasks they have bidded on
