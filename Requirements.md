@@ -1,8 +1,8 @@
 # wrkify requirements
 ### 01 create a task.
-| actor | trigger | precondition | postcondition |
-|-------|---------|--------------|---------------|
-| task requester | user chooses to enter a trask | user knows title and description | new task is shown in users tasks |
+| actor | trigger | precondition | postcondition | related artifact |
+|-------|---------|--------------|---------------|------------------|
+| task requester | user chooses to enter a trask | user knows title and description | new task is shown in users tasks | US 1.01.01 |
 
 - user enters title and description
 - user creates task
@@ -205,7 +205,3 @@ they have been assigned to
 
 - user is shown a map with all available tasks (requested and bidded)
 
-### 26 TEST
-| haha | meme | xd |
-|------|------|----|
-|entry | entry2 | entry 3|
