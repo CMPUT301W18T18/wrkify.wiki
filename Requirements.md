@@ -205,3 +205,7 @@ they have been assigned to
 
 - user is shown a map with all available tasks (requested and bidded)
 
+### 26 TEST
+| haha | meme | xd |
+|------|------|----|
+|entry | entry2 | entry 3|
