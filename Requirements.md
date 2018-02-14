@@ -83,9 +83,84 @@
 - task provider is prompted for confirmation
 - bid is set for task
 
-### 11 show bidded tasks
+### 11 show bidded tasks provider
 | actor | trigger | precondition | postcondition |
 |-------|---------|--------------|---------------|
-| task provider | tbd | none | none |
+| task provider | user selects show bidded tasks | none | none |
 
-- task provider is show all tasks they have bidded on
+- task provider is shown all tasks they have bidded on
+
+### 12 task bid notification
+| actor | trigger | precondition | postcondition | related artifact |
+|-------|---------|--------------|---------------| ---------------- |
+| task requester | a bid is placed | task is owned by user | user is notified | US 05.03.01 |
+
+- notification showing new bid is pushed to user showing new bid price.
+
+### 13 show bidded tasks requester
+| actor | trigger | precondition | postcondition | related artifact |
+|-------|---------|--------------|---------------| ---------------- |
+| task requester | user selects view bidded tasks | none | none | US 05.05.01 |
+
+- task requester is shown a list of their tasks that have status: bidded.
+
+### 14 accept bid
+| actor | trigger | precondition | postcondition | related artifact |
+|-------|---------|--------------|---------------| ---------------- |
+| task requester | task requester accepts bid | task has bids | status becomes accpeted | US 05.06.01 |
+
+- task requester chooses a bid
+- task requester is prompted for confirmation
+- bid status changes
+
+### 15 decline bid
+| actor | trigger | precondition | postcondition | related artifact |
+|-------|---------|--------------|---------------| ---------------- |
+| task requester | task requester selects decline bid | task has bid | bid is removed | US 05.07.01 |
+
+- task requester chooses a bid
+- task requester is prompted for confirmation
+- bid status changes
+
+### 16 view assigned tasks provider
+| actor | trigger | precondition | postcondition | related artifact |
+|-------|---------|--------------|---------------| ---------------- |
+| task provider | user selects view assigned tasks | none | none | US 06.01.01 |
+
+- user is shown all tasks they have been assigned
+
+### 17 view assigned tasks requester
+| actor | trigger | precondition | postcondition | related artifact |
+|-------|---------|--------------|---------------| ---------------- |
+| task requester | user selects view assigned tasks | none | none | US 06.02.01 |
+
+- user is shown all of their tasks with status assigned and the task providers
+they have been assigned to
+
+### 18 complete task
+| actor | trigger | precondition | postcondition | related artifact |
+|-------|---------|--------------|---------------| ---------------- |
+| task provider | user selects to finish | task is assigned | status=done | US 07.01.01 |
+
+- user is prompted for confirmation
+- task status becomes done
+
+### 19 unassign task
+| actor | trigger | precondition | postcondition | related artifact |
+|-------|---------|--------------|---------------| ---------------- |
+| task requester | user selects unassign | task is assigned | status=requested | US 07.02.01 |
+
+- user is prompted for confirmation
+- task status becomes requested
+
+### 20 offline behavior
+| actor | trigger | precondition | postcondition | related artifact |
+|-------|---------|--------------|---------------| ---------------- |
+| task requester | internet is disconnected | none | task changes uploaded when connected | US 08.01.01 |
+
+- network disconnects
+- task requester adds or edits task normaly
+- network reconnects
+- task is uploaded
+
+### 21 
