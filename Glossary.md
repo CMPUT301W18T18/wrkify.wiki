@@ -1,3 +1,3 @@
 # Terms
-## License
-### Reference Documentation
+# License
+# Reference Documentation
