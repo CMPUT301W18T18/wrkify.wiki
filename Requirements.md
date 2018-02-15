@@ -17,7 +17,7 @@
 
 ### 03 edit task.
 | actor | trigger | precondition | postcondition | related artifact |
-|-------|---------|--------------|---------------|-------------------|
+|-------|---------|--------------|---------------|------------------|
 | task requester | user selects task to edit from list | task exists | task is changed | US 1.03.01 |
 
 1. user selects a task to edit
@@ -27,7 +27,7 @@
 
 ### 04 delete task.
 | actor | trigger | precondition | postcondition | related artifact |
-|-------|---------|--------------|---------------|-------------------|
+|-------|---------|--------------|---------------|------------------|
 | task requester | user selects task to delete | task has not been assigned | task is gone from list | US 1.04.01 |
 
 1. user selects task
@@ -37,8 +37,8 @@
 
 ### 05 view task.
 | actor | trigger | precondition | postcondition | related artifact |
-|-------|---------|--------------|---------------| US 2.01.01 |
-| any | user selects task | task exists | user gets details about selected task |
+|-------|---------|--------------|---------------|------------------|
+| any | user selects task | task exists | user gets details about selected task | 2.01.01 |
 
 1. user goes to desired task list 
 2. user selects task
@@ -46,7 +46,7 @@
 
 ### 06 create profile
 | actor | trigger | precondition | postcondition | related artifact |
-|-------|---------|--------------|---------------|------------|
+|-------|---------|--------------|---------------|------------------|
 | any | user chooses to make account | username is not taken | user can log in | US 3.01.01 |
 
 1. user goes to login screen, chooses to register account
@@ -54,8 +54,8 @@
 3. user is taken to main screen of app, logged in
 
 ### 07 edit profile
-| actor | trigger | precondition | postcondition | related artifacts |
-|-------|---------|--------------|---------------|-------------------|
+| actor | trigger | precondition | postcondition | related artifact |
+|-------|---------|--------------|---------------|------------------|
 | any | user selects edit profile | profile changed | US 3.02.01 |
 
 1. user goes to profile and selects edit
@@ -63,50 +63,55 @@
 3. profile now shows new info (if confirmed)
 
 ### 08 view profile
-| actor | trigger | precondition | postcondition | related artifacts|
-|-------|---------|--------------|---------------|
-| any | user selects a username | username is valid | user sees other user's information |
+| actor | trigger | precondition | postcondition | related artifact|
+|-------|---------|--------------|---------------|-----------------|
+| any | user selects a username | username is valid | user sees other user's information | 3.03.01 |
 
-- users sees the username along with the corresponding contact information
+1. user selects username
+2. user sees the other user's profile
 
 ### 09 search
-| actor | trigger | precondition | postcondition |
-|-------|---------|--------------|---------------|
-| task provider | task provider selects search | task provider knows search terms | the search results are displayed |
+| actor | trigger | precondition | postcondition | related artifact |
+|-------|---------|--------------|---------------|------------------|
+| task provider | task provider selects search | task provider knows search terms | the search results are displayed | 4.01.01 and 4.02.01 |
 
-- user enters search terms
-- a sorted list of tasks is displayed all with status requested or bidded
-- each task shows title and a status with the option to display more info
+1. user selects search
+2. user enters search terms
+3. sorted matches with status of requested or bidded are shown, with information
+4. user can select a task to get more info
 
 ### 10 bid
-| actor | trigger | precondition | postcondition |
-|-------|---------|--------------|---------------|
-| task provider | task provider selects bid | bid is smaller than current bid | bid is the new bid on task |
+| actor | trigger | precondition | postcondition | related artifact |
+|-------|---------|--------------|---------------|------------------|
+| task provider | task provider selects task | task provider knows how much to bid | task has new bid | 5.01.01 |
 
-- task provider enters a price
-- task provider is prompted for confirmation
-- bid is set for task
+1. task provider selects task
+2. task provider enters a price
+3. task provider is prompted for confirmation
+4. bid is set for task
 
 ### 11 show bidded tasks provider
-| actor | trigger | precondition | postcondition |
-|-------|---------|--------------|---------------|
-| task provider | user selects show bidded tasks | none | none |
+| actor | trigger | precondition | postcondition | related article |
+|-------|---------|--------------|---------------|-----------------|
+| task provider | user selects show bidded tasks | user has an account | user sees a list of their bids | 5.02.01 |
 
-- task provider is shown all tasks they have bidded on
+1. task provider chooses to view all their bidded tasks
+2. task provider is shown list of all tasks they have bidded on
 
 ### 12 task bid notification
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------| ---------------- |
 | task requester | a bid is placed | task is owned by user | user is notified | US 05.03.01 |
 
-- notification showing new bid is pushed to user showing new bid price.
+1. notification showing new bid is pushed to requester, showing new bid price.
 
 ### 13 show bidded tasks requester
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------| ---------------- |
-| task requester | user selects view bidded tasks | none | none | US 05.05.01 |
+| task requester | user selects view bidded tasks | none | user sees tasks having bids | US 05.04.01 |
 
-- task requester is shown a list of their tasks that have status: bidded.
+1. requester chooses to view their tasks having bids
+2. task requester is shown a list of their tasks that have status: bidded.
 
 ### 14 accept bid
 | actor | trigger | precondition | postcondition | related artifact |
