@@ -4,7 +4,7 @@
 |-------|---------|--------------|---------------|------------------|
 | task requester | user chooses to create a task | user knows title and description | new task created and shown in requested tasks | US 1.01.01 |
 
-1. requester enters title and description, possibly selects location and/or image or takes a picture
+1. requester enters title and description, possibly selects location and/or image
 2. requester confirms creation
 3. new task created with "requested" status, and is shown to requester
 
@@ -184,40 +184,40 @@ they have been assigned to
 |-------|---------|--------------|---------------| ---------------- |
 | task requester | user creates task or chooses attach | photo is less than 65536 bytes | photo is on task | US 09.01.01 US, 09.03.01|
 
-- user selects attach photo from some task editing context
-- user chooses a photo from their photo album
-- photo is visible on the task
+1. user selects attach photo from some task editing context
+2. user chooses a photo from their photo album
+3. photo is visible on the task
 
 ### 22 view photograph
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------| ---------------- |
 | any | user views a task | task has photo | none | US 09.02.01 |
 
-- user sees thumbnails in task details
-- user selects thumbnail to see full picture
-- user returns to task
+1. user sees thumbnails in task details
+2. user selects thumbnail to see full picture
 
 ### 23 set location
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------| ---------------- |
 | task requester | user selects set location | task exists or is being created | task has an attached location | US 10.01.01 |
 
-- user is given a map centred on the users current location.
-- user can move the map to select a location
-- user sets location
-- user returns to the task, with the location shown
+1. user is given a map centered on the users current location.
+2. user can move the map to select a location
+3. user sets location
+4. user returns to the task, with the location shown
 
 ### 24 view task location
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------| ---------------- |
 | any | user views a task | task has a location | none | US 10.02.01 |
 
-- user sees the location of a task on the task page
+1. user sees the location of a task on the task page
+2. user can view the exact location on a map through some interaction
 
 ### 25 task map
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------| ---------------- |
 | task provider | user opens task map | there are tasks with locations | none | US 10.03.01 |
 
-- user is shown a map with all available tasks (requested and bidded)
+1. user is shown a map with all available tasks (requested and bidded)
 
