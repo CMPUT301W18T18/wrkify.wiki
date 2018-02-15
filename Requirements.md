@@ -2,28 +2,28 @@
 ### 01 create a task.
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------|------------------|
-| task requester | user chooses to create a task | user knows title and description | new task created and shown in user's requested tasks | US 1.01.01 |
+| task requester | user chooses to create a task | user knows title and description | new task created and shown in requested tasks | US 1.01.01 |
 
-1. user enters title and description, possibly selects location and/or image or takes a picture
-2. user confirms creation
-3. new task created with "requested" status, and is shown to user
+1. requester enters title and description, possibly selects location and/or image or takes a picture
+2. requester confirms creation
+3. new task created with "requested" status, and is shown to requester
 
 ### 02 view own requested tasks.
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------|------------------|
-| task requester | task requester navigates to list view | the user exists | the user sees information about their requested tasks | US 1.02.01 |
-1. user navigates to view
-2. user sees a list of the tasks they requested, and each item shows status and title
+| task requester | task requester navigates to list view | the requester exists as a user | the requester sees information about their requested tasks | US 1.02.01 |
+1. requester navigates to view
+2. requester sees a list of the tasks they requested, and each item shows status and title
 
 ### 03 edit task.
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------|------------------|
 | task requester | user selects task to edit from list | task exists | task is changed | US 1.03.01 |
 
-1. user selects a task to edit
-2. user sees fields with their current values
-3. user can change the fields, then confirm or cancel
-4. user returns to the list of tasks with the updated task, or original if cancelled
+1. requester selects a task to edit
+2. requester sees fields with their current values
+3. requester can change the fields, then confirm or cancel
+4. requester returns to the list of tasks with the updated task, or original if cancelled
 
 ### 04 delete task.
 | actor | trigger | precondition | postcondition | related artifact |
@@ -113,71 +113,78 @@
 1. requester chooses to view their tasks having bids
 2. task requester is shown a list of their tasks that have status: bidded.
 
-### 14 accept bid
+### 14 accept/view bids on task
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------| ---------------- |
-| task requester | task requester accepts bid | task has bids | status becomes accpeted | US 05.06.01 |
+| task requester | selects a task| task has bids | status of task becomes assigned | US 5.05.01, US 05.06.01 |
 
-- task requester chooses a bid
-- task requester is prompted for confirmation
-- bid status changes
+1. task requester chooses a task and is shown its bids
+2. requester can select a bid
+3. requester can accept or decline bid
+4. task requester is prompted for confirmation
+5. bid is removed, or assigned
 
 ### 15 decline bid
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------| ---------------- |
-| task requester | task requester selects decline bid | task has bid | bid is removed | US 05.07.01 |
+| task requester | task requester selects a task | task has bid | bid is removed | US 05.07.01 |
 
-- task requester chooses a bid
-- task requester is prompted for confirmation
-- bid status changes
+1. task requester chooses a task
+2. task requester chooses a bid
+3. task requester is prompted for confirmation
+4. bid is declined
 
 ### 16 view assigned tasks provider
 | actor | trigger | precondition | postcondition | related artifact |
-|-------|---------|--------------|---------------| ---------------- |
-| task provider | user selects view assigned tasks | none | none | US 06.01.01 |
+|-------|---------|--------------|---------------|------------------|
+| task provider | provider selects view assigned tasks | none | user sees assigned tasks | US 06.01.01 |
 
-- user is shown all tasks they have been assigned
+1. user is shown all tasks they have been assigned, with their information
 
 ### 17 view assigned tasks requester
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------| ---------------- |
 | task requester | user selects view assigned tasks | none | none | US 06.02.01 |
 
-- user is shown all of their tasks with status assigned and the task providers
+1. requester is shown all of their tasks with status assigned and the task providers
 they have been assigned to
 
 ### 18 complete task
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------| ---------------- |
-| task provider | user selects to finish | task is assigned | status=done | US 07.01.01 |
+| task requester | user selects to finish | task is assigned | status=done | US 07.01.01 |
 
-- user is prompted for confirmation
-- task status becomes done
+1. requester finds task
+2. requester sets it to done
+3. requester is prompted for confirmation
+4. task status becomes done
 
 ### 19 unassign task
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------| ---------------- |
-| task requester | user selects unassign | task is assigned | status=requested | US 07.02.01 |
+| task requester | user selects task | task is assigned | status=requested | US 07.02.01 |
 
-- user is prompted for confirmation
-- task status becomes requested
+1. user finds task
+2. user sets task to requested
+3. user is prompted for confirmation
+4. task status becomes requested
 
 ### 20 offline behavior
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------| ---------------- |
 | task requester | internet is disconnected | none | task changes uploaded when connected | US 08.01.01 |
 
-- network disconnects
-- task requester adds or edits task normaly
-- network reconnects
-- task is uploaded
+1. network disconnects
+2. task requester adds or edits task normally
+3. network reconnects
+4. task is uploaded
 
 ### 21 attach photograph
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------| ---------------- |
 | task requester | user creates task or chooses attach | photo is less than 65536 bytes | photo is on task | US 09.01.01 US, 09.03.01|
 
-- user selects attach photo
+- user selects attach photo from some task editing context
 - user chooses a photo from their photo album
 - photo is visible on the task
 
