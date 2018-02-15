@@ -1,5 +1,5 @@
 # Terms
-**Task** refers to a job/service/product that is requested for by a task requester, which can potentially be provided by a task provider at an agreed upon price.
+**Task** refers to a job/service/product that is requested for by a task requester, which can potentially be provided by a task provider.
 
 **Bid** refers to an offer made by a task provider in reference to the price associated with completing a certain task request. Bidding is competitive as the task requester can choose which bid to accept if there is more than one. An accepted bid means that the task requester and task provider are in agreement with regards to price, and thus the task can be completed.
 
