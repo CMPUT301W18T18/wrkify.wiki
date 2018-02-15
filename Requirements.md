@@ -2,28 +2,29 @@
 ### 01 create a task.
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------|------------------|
-| task requester | user chooses to enter a trask | user knows title and description | new task is shown in users tasks | US 1.01.01 |
+| task requester | user chooses to enter a task | user knows title and description | new task created and shown in user's requested tasks | US 1.01.01 |
 
-- user enters title and description
-- user creates task
-- task has requested status
+1. user enters title and description, possibly selects location and/or image or takes a picture
+2. user confirms creation
+3. new task created with "requested" status, and is shown to user
 
-### 02 view tasks.
+### 02 view own requested tasks.
 | actor | trigger | precondition | postcondition |
 |-------|---------|--------------|---------------|
-| task requester | none | the user exists | none |
-
-- user sees a list of the tasks they requested.
-- each task shows that status and title
+| task requester | task requester navigates to list view | the user exists | the user sees information about their requested tasks |
+1. user navigates to view
+2. user sees a list of the tasks they requested, and each item shows status and title
 
 ### 03 edit task.
 | actor | trigger | precondition | postcondition |
 |-------|---------|--------------|---------------|
-| task requester | user selects edit task | task has not yet been assigned | task is changed in task list |
+| task requester | user selects task to edit from list | task exists | task is changed |
 
-- user sees list of fields with their previous values
-- user can change the fields
-- user returns to the list of tasks with the updated task
+1. user selects a task to edit
+2. user sees fields with their current values
+3. user can change the fields, then confirm or cancel
+3.1.1
+4. user returns to the list of tasks with the updated task
 
 ### 04 delete task.
 | actor | trigger | precondition | postcondition |
