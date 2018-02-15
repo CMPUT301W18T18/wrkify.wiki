@@ -2,67 +2,70 @@
 ### 01 create a task.
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------|------------------|
-| task requester | user chooses to enter a task | user knows title and description | new task created and shown in user's requested tasks | US 1.01.01 |
+| task requester | user chooses to create a task | user knows title and description | new task created and shown in user's requested tasks | US 1.01.01 |
 
 1. user enters title and description, possibly selects location and/or image or takes a picture
 2. user confirms creation
 3. new task created with "requested" status, and is shown to user
 
 ### 02 view own requested tasks.
-| actor | trigger | precondition | postcondition |
-|-------|---------|--------------|---------------|
-| task requester | task requester navigates to list view | the user exists | the user sees information about their requested tasks |
+| actor | trigger | precondition | postcondition | related artifact |
+|-------|---------|--------------|---------------|------------------|
+| task requester | task requester navigates to list view | the user exists | the user sees information about their requested tasks | US 1.02.01 |
 1. user navigates to view
 2. user sees a list of the tasks they requested, and each item shows status and title
 
 ### 03 edit task.
-| actor | trigger | precondition | postcondition |
-|-------|---------|--------------|---------------|
-| task requester | user selects task to edit from list | task exists | task is changed |
+| actor | trigger | precondition | postcondition | related artifact |
+|-------|---------|--------------|---------------|-------------------|
+| task requester | user selects task to edit from list | task exists | task is changed | US 1.03.01 |
 
 1. user selects a task to edit
 2. user sees fields with their current values
 3. user can change the fields, then confirm or cancel
-3.1.1
-4. user returns to the list of tasks with the updated task
+4. user returns to the list of tasks with the updated task, or original if cancelled
 
 ### 04 delete task.
-| actor | trigger | precondition | postcondition |
-|-------|---------|--------------|---------------|
-| task requester | user chooses delete task | task has not been assigned | task is gone from list |
+| actor | trigger | precondition | postcondition | related artifact |
+|-------|---------|--------------|---------------|-------------------|
+| task requester | user selects task to delete | task has not been assigned | task is gone from list | US 1.04.01 |
 
-- user selects the delete button
-- user is prompted for confirmation
-- task is gone from users task list (if deletion confirmed)
+1. user selects task
+2. user chooses to delete the task
+3. user is prompted for confirmation
+4. task is gone from users task list (if deletion confirmed)
 
 ### 05 view task.
-| actor | trigger | precondition | postcondition |
-|-------|---------|--------------|---------------|
-| any | user selelects task | none | none |
+| actor | trigger | precondition | postcondition | related artifact |
+|-------|---------|--------------|---------------| US 2.01.01 |
+| any | user selects task | task exists | user gets details about selected task |
 
-- user sees task title, description, status, and lowest bid
-- user can return to previous screen
+1. user goes to desired task list 
+2. user selects task
+3. user sees task title, description, status, and lowest bid
 
 ### 06 create profile
-| actor | trigger | precondition | postcondition |
-|-------|---------|--------------|---------------|
-| any | app is first opened | username is not taken | user can log in |
+| actor | trigger | precondition | postcondition | related artifact |
+|-------|---------|--------------|---------------|------------|
+| any | user chooses to make account | username is not taken | user can log in | US 3.01.01 |
 
-- user enters username and contact information
-- user is taken to main screen of app
+1. user goes to login screen, chooses to register account
+2. user enters username and contact information
+3. user is taken to main screen of app, logged in
 
 ### 07 edit profile
-| actor | trigger | precondition | postcondition |
-|-------|---------|--------------|---------------|
-| any | user selects edit profile | user has a profile |  |
+| actor | trigger | precondition | postcondition | related artifacts |
+|-------|---------|--------------|---------------|-------------------|
+| any | user selects edit profile | profile changed | US 3.02.01 |
 
-- user edits profile
-- profile now shows new info
+1. user goes to profile and selects edit
+2. user changes information, selects confirm or cancel
+3. profile now shows new info (if confirmed)
 
 ### 08 view profile
-| actor | trigger | precondition | postcondition |
+| actor | trigger | precondition | postcondition | related artifacts|
 |-------|---------|--------------|---------------|
-| any | user selects a username | username is valid | none
+| any | user selects a username | username is valid | user sees other user's information |
 
 - users sees the username along with the corresponding contact information
 
