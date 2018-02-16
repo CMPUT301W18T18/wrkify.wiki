@@ -8,9 +8,11 @@ create, post, manage or edit their tasks. A task requester creates and requests 
 
 **Task Provider** also refers to a contextual definition of a user. A user acts as a task provider when they bid on, search for and complete tasks that have been requested by a task requester.
 
-**User** refers to anyone using the app. Users create an account upon signup, and can act as both, task requesters and task providers, depending on the context, under the same account.
+**[User](https://developer.twitter.com/en/docs/tweets/data-dictionary/overview/user-object)** refers to anyone using the app. Users create an account upon signup, and can act as both, task requesters and task providers, depending on the context, under the same account.
 
 # License
 Copyright 2018 Craig Lindsay, John Dorn, Peter Elliott, Stefan Vidakovic, Tayler Folkerson, Tao Huang
 
 wrkify is available under the [Apache 2.0 License](https://github.com/CMPUT301W18T18/wrkify/blob/master/LICENSE)
+
+Copying or redistribution of this software must follow the guidelines found in the license.
