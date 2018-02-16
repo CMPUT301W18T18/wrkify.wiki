@@ -1,11 +1,11 @@
 Welcome to the wrkify wiki!
 
 The team consists of:
-* Craig Lindsay
-* John Dorn
-* Peter Elliott
+* Craig Lindsay (PleasedBit)
+* John Dorn (abxjdorn)
+* Peter Elliott (Petelliott)
 * Stefan Vidakovic (StefanVidakovic)
-* Tao Huang
+* Tao Huang (thuang2)
 * Taylor Folkerson
 
 # Reference Documentation
