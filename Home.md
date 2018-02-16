@@ -6,7 +6,7 @@ The team consists of:
 * Peter Elliott (Petelliott)
 * Stefan Vidakovic (StefanVidakovic)
 * Tao Huang (thuang2)
-* Taylor Folkerson
+* Taylor Folkerson (Taylor F)
 
 # Reference Documentation
 [User Stories](http://www.agilemodeling.com/artifacts/userStory.htm)
