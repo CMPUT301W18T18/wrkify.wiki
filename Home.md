@@ -16,7 +16,10 @@ The team consists of:
 # Meeting Minutes
 
 # Project Part 2
-
+1. [Requirements](https://github.com/CMPUT301W18T18/wrkify/wiki/Requirements)
+2. [User Interface](https://github.com/CMPUT301W18T18/wrkify/wiki/User-Interface)
+3. [Timeline](https://github.com/CMPUT301W18T18/wrkify/wiki/Timeline)
+4. [Glossary](https://github.com/CMPUT301W18T18/wrkify/wiki/Glossary)
 # Project Part 3
 
 # Project Part 4
