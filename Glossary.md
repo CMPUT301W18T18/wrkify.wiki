@@ -13,4 +13,6 @@ create, post, manage or edit their tasks. A task requester creates and requests 
 # License
 Copyright 2018 Craig Lindsay, John Dorn, Peter Elliott, Stefan Vidakovic, Tayler Folkerson, Tao Huang
 
+wrkify is available under the [Apache 2.0 License](https://github.com/CMPUT301W18T18/wrkify/blob/master/LICENSE)
+
 # Reference Documentation
