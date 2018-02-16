@@ -6,6 +6,7 @@
 - [ ] task lists REQ. 2, 11, 13, 16, 17
 - [ ] task statuses REQ. 14, 15, 18, 19
 ## before part 5
+- [ ] task checklists REQ. 26, 27
 - [ ] offline behavior REQ. 20
 - [ ] push notifications REQ. 12
 - [ ] photos REQ. 21, 22
