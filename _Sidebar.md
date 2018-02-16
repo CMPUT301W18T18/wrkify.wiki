@@ -1,3 +1,5 @@
+[Home](https://github.com/CMPUT301W18T18/wrkify/wiki)
+
 [Reference Documentation](https://github.com/CMPUT301W18T18/wrkify/wiki#reference-documentation)
 
 [Project Part 2](https://github.com/CMPUT301W18T18/wrkify/wiki#project-part-2)
