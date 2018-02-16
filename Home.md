@@ -9,6 +9,9 @@ The team consists of:
 * Taylor Folkerson
 
 # Reference Documentation
+[User Stories](http://www.agilemodeling.com/artifacts/userStory.htm)
+
+[Werkify](https://werkify.nl/)
 
 # Meeting Minutes
 
