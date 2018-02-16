@@ -16,3 +16,4 @@ Copyright 2018 Craig Lindsay, John Dorn, Peter Elliott, Stefan Vidakovic, Tayler
 wrkify is available under the [Apache 2.0 License](https://github.com/CMPUT301W18T18/wrkify/blob/master/LICENSE)
 
 # Reference Documentation
+[User Stories](http://www.agilemodeling.com/artifacts/userStory.htm)
