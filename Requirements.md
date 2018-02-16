@@ -2,7 +2,7 @@
 ### 01 create a task.
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------|------------------|
-| task requester | user chooses to create a task | user knows title and description | new task created and shown in requested tasks | US 1.01.01 |
+| task requester | user chooses to create a task | user knows title and description | new task created and shown in requested tasks | US 1.01.01, US 01.01.02,US 01.01.03  |
 
 1. requester enters title and description, possibly selects location and/or image
 2. requester confirms creation
@@ -18,7 +18,7 @@
 ### 03 edit task.
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------|------------------|
-| task requester | user selects task to edit from list | task exists | task is changed | US 1.03.01 |
+| task requester | user selects task to edit from list | task exists | task is changed | US 1.03.01, US 01.01.02, US 01.01.03  |
 
 1. requester selects a task to edit
 2. requester sees fields with their current values (title < 30 chars, dectription < 300 chars)
