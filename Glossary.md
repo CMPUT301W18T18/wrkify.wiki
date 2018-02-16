@@ -11,6 +11,6 @@ create, post, manage or edit their tasks. A task requester creates and requests 
 **User** refers to anyone using the app. Users create an account upon signup, and can act as both, task requesters and task providers, depending on the context, under the same account.
 
 # License
-Copyright 2018 Craig Lindsay, John Dorn, Peter Elliot, Stefan Vidakovic, Tayler Folkerson, Tao Huang
+Copyright 2018 Craig Lindsay, John Dorn, Peter Elliott, Stefan Vidakovic, Tayler Folkerson, Tao Huang
 
 # Reference Documentation
