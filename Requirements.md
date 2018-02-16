@@ -21,7 +21,7 @@
 | task requester | user selects task to edit from list | task exists | task is changed | US 1.03.01 |
 
 1. requester selects a task to edit
-2. requester sees fields with their current values
+2. requester sees fields with their current values (title < 30 chars, dectription < 300 chars)
 3. requester can change the fields, then confirm or cancel
 4. requester returns to the list of tasks with the updated task, or original if cancelled
 
@@ -96,7 +96,7 @@
 | task provider | user selects show bidded tasks | user has an account | user sees a list of their bids | 5.02.01 |
 
 1. task provider chooses to view all their bidded tasks
-2. task provider is shown list of all tasks they have bidded on
+2. task provider is shown list of all tasks they have bidded on with title, name lowest bid, lowest bid,and their bid.
 
 ### 12 task bid notification
 | actor | trigger | precondition | postcondition | related artifact |
