@@ -8,9 +8,14 @@ The team consists of:
 * Tao Huang
 * Taylor Folkerson
 
-#Reference Documentation
-#Meeting Minutes
-#Project Part 2
-#Project Part 3
-#Project Part 4
-#Project Part 5
+# Reference Documentation
+
+# Meeting Minutes
+
+# Project Part 2
+
+# Project Part 3
+
+# Project Part 4
+
+# Project Part 5
