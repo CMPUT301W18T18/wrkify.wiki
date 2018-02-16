@@ -221,3 +221,18 @@ they have been assigned to
 
 1. user is shown a map with all available tasks (requested and bidded)
 
+### 26 checklists requester
+| actor | trigger | precondition | postcondition | related artifact |
+|-------|---------|--------------|---------------| ---------------- |
+| task requester | task creation/edit | none | task has checklist | none |
+
+1. task requester enters a list of steps to do the task
+2. check list appears on task, with no items checked
+
+### 27 checklists provider
+| actor | trigger | precondition | postcondition | related artifact |
+|-------|---------|--------------|---------------| ---------------- |
+| task provider | none | task has a checklist and is assigned to user | checklist stauts changed | none |
+
+1. task provider checks off part of the task
+2. new checklist is visible to all users
