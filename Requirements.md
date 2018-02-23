@@ -2,7 +2,7 @@
 ### 01 create a task.
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------|------------------|
-| task requester | user chooses to create a task | user knows title and description | new task created and shown in requested tasks | US 1.01.01, US 01.01.02,US 01.01.03  |
+| task requester | user chooses to create a task | user knows title and description | new task created and shown in requested tasks | US 1.01.01, US 01.01.02, US 01.01.03, US 02.02.01  |
 
 1. requester enters title and description, possibly selects location and/or image
 2. requester confirms creation
@@ -47,16 +47,16 @@
 ### 06 create profile
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------|------------------|
-| any | user chooses to make account | username is not taken | user can log in | US 3.01.01 |
+| any | user chooses to make account | username is not taken, username is less than 24 chrachters | user can log in | US 3.01.01, US 03.01.02, US 03.01.03 |
 
 1. user goes to login screen, chooses to register account
-2. user enters username and contact information
+2. user enters username, phone number and password
 3. user is taken to main screen of app, logged in
 
 ### 07 edit profile
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------|------------------|
-| any | user selects edit profile | profile changed | US 3.02.01 |
+| any | user selects edit profile | profile changed | US 3.02.01, US 03.01.03 |
 
 1. user goes to profile and selects edit
 2. user changes information, selects confirm or cancel
@@ -83,7 +83,7 @@
 ### 10 bid
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------|------------------|
-| task provider | task provider selects task | task provider knows how much to bid | task has new bid | 5.01.01 |
+| task provider | task provider selects task | task provider knows how much to bid | task has new bid | 5.01.01, US 02.02.01 |
 
 1. task provider selects task
 2. task provider enters a price
@@ -116,7 +116,7 @@
 ### 14 accept/view bids on task
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------| ---------------- |
-| task requester | selects a task| task has bids | status of task becomes assigned | US 5.05.01, US 05.06.01 |
+| task requester | selects a task| task has bids | status of task becomes assigned | US 5.05.01, US 05.06.01, US 02.02.01 |
 
 1. task requester chooses a task and is shown its bids
 2. requester can select a bid
@@ -127,7 +127,7 @@
 ### 15 decline bid
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------| ---------------- |
-| task requester | task requester selects a task | task has bid | bid is removed | US 05.07.01 |
+| task requester | task requester selects a task | task has bid | bid is removed | US 05.07.01, US 02.02.01 |
 
 1. task requester chooses a task
 2. task requester chooses a bid
@@ -152,7 +152,7 @@ they have been assigned to
 ### 18 complete task
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------| ---------------- |
-| task requester | user selects to finish | task is assigned | status=done | US 07.01.01 |
+| task requester | user selects to finish | task is assigned | status=done | US 07.01.01, US 02.02.01 |
 
 1. requester finds task
 2. requester sets it to done
@@ -162,7 +162,7 @@ they have been assigned to
 ### 19 unassign task
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------| ---------------- |
-| task requester | user selects task | task is assigned | status=requested | US 07.02.01 |
+| task requester | user selects task | task is assigned | status=requested | US 07.02.01, US 02.02.01 |
 
 1. user finds task
 2. user sets task to requested
