@@ -11,6 +11,7 @@
 
 #### exception flow
 1. user enters an invalidly formated peice of information.
+
 1.1. user is told to enter that peice of information again.
 
 ### 02 view own requested tasks.
@@ -37,6 +38,7 @@
 
 #### exception flow
 1. user enters an invalidly formated peice of information.
+
 1.1. user is told to enter that peice of information again.
 
 ### 04 delete task.
@@ -52,6 +54,7 @@
 
 #### exception flow
 1. user enters an invalidly formated peice of information.
+
 1.1. user is told to enter that peice of information again.
 
 ### 05 view task.
@@ -78,6 +81,7 @@
 
 #### exception flow
 1. user enters an invalidly formated peice of information.
+
 1.1. user is told to enter that peice of information again.
 
 ### 07 edit profile
@@ -92,6 +96,7 @@
 
 #### exception flow
 1. user enters an invalidly formated peice of information.
+
 1.1. user is told to enter that peice of information again.
 
 ### 08 view profile
@@ -245,6 +250,7 @@ they have been assigned to
 
 #### exception flow
 1. task fails to upload
+
 1.1 task is stored and uploaded when network connects
 
 ### 21 attach photograph
@@ -259,6 +265,7 @@ they have been assigned to
 
 #### exception flow
 1. photo is too large
+
 1.1 photo is downsampled or rejected
 
 ### 22 view photograph
@@ -286,6 +293,7 @@ they have been assigned to
 
 #### exception flow
 1. location is not available on device
+
 1.1 map is zoomed out on world for user to select
 
 ### 24 view task location
