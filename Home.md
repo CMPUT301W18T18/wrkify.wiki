@@ -21,7 +21,7 @@ The team consists of:
 3. [Release Timeline](https://github.com/CMPUT301W18T18/wrkify/wiki/Timeline)
 4. [Glossary](https://github.com/CMPUT301W18T18/wrkify/wiki/Glossary)
 # Project Part 3
-1.Object Oriented Analysis and Design
+1. [Object Oriented Analysis and Design]https://github.com/CMPUT301W18T18/wrkify/wiki/Object-Oriented-Analysis-and-Design
 # Project Part 4
 
 # Project Part 5
