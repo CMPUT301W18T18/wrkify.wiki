@@ -47,7 +47,7 @@
 ### 06 create profile
 | actor | trigger | precondition | postcondition | related artifact |
 |-------|---------|--------------|---------------|------------------|
-| any | user chooses to make account | username is not taken, username is less than 24 chrachters | user can log in | US 3.01.01, US 03.01.02, US 03.01.03 |
+| any | user chooses to make account | username is not taken, username is 24 characters or less | user can log in | US 3.01.01, US 03.01.02, US 03.01.03 |
 
 1. user goes to login screen, chooses to register account
 2. user enters username, phone number and password
