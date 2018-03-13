@@ -5,7 +5,7 @@ The team consists of:
 * John Dorn (abxjdorn)
 * Peter Elliott (Petelliott)
 * Stefan Vidakovic (StefanVidakovic)
-* Tao Huang (thuang2)
+* ~Tao Huang (thuang2)~
 * Taylor Folkerson (Taylor F)
 
 # Reference Documentation
