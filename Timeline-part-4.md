@@ -4,7 +4,7 @@
 - [x] Search REQ. 9
 - [x] bidding REQ. 10, 14, 15
 - [x] task lists REQ. 2, 11, 13, 16, 17
-- [x] task statuses REQ. 14, 15, ~~18~~, ~~19~~
+- [x] task statuses REQ. 14, 15, 18, 19
 ## before part 5
 - [ ] task checklists REQ. 26, 27
 - [ ] offline behavior REQ. 20
