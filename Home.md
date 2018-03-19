@@ -23,10 +23,8 @@ The team consists of:
 # Project Part 3
 1. [Object Oriented Analysis and Design](https://github.com/CMPUT301W18T18/wrkify/wiki/Object-Oriented-Analysis-and-Design)
 # Project Part 4
-
 1. [Object Oriented Analysis and Design](https://github.com/CMPUT301W18T18/wrkify/wiki/Object-Oriented-Analysis-and-Design-Part-4)
 2. [Reuse Statement](https://github.com/CMPUT301W18T18/wrkify/wiki/Reuse-Statement)
-
 3. [Release Timeline](https://github.com/CMPUT301W18T18/wrkify/wiki/Timeline-part-4)
 
 # Project Part 5
