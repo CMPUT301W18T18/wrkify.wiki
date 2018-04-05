@@ -1,7 +1,7 @@
 Welcome to the wrkify wiki!
 
 The team consists of:
-* Craig Lindsay (PleasedBit)
+* ~Craig Lindsay (PleasedBit)~
 * John Dorn (abxjdorn)
 * Peter Elliott (Petelliott)
 * Stefan Vidakovic (StefanVidakovic)
