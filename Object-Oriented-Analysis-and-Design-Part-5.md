@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/CMPUT301W18T18/wrkify/master/doc/classes-part5update.png)
