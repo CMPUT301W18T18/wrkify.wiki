@@ -30,3 +30,5 @@ The team consists of:
 # Project Part 5
 
 1. [video demo](https://vimeo.com/263929497)
+2. [Reuse Statement](https://github.com/CMPUT301W18T18/wrkify/wiki/Reuse-Statement-part-5)
+3. [Object Oriented Analysis and Design](https://github.com/CMPUT301W18T18/wrkify/wiki/Object-Oriented-Analysis-and-Design-Part-5)
