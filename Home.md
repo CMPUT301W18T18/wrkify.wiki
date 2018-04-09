@@ -28,3 +28,5 @@ The team consists of:
 3. [Release Timeline](https://github.com/CMPUT301W18T18/wrkify/wiki/Timeline-part-4)
 
 # Project Part 5
+
+1 [video demo](https://vimeo.com/263929497)
