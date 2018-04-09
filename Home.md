@@ -29,4 +29,4 @@ The team consists of:
 
 # Project Part 5
 
-1 [video demo](https://vimeo.com/263929497)
+1. [video demo](https://vimeo.com/263929497)
