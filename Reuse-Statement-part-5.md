@@ -13,3 +13,5 @@ the following libraries/resources were reused:
 - [material design support library](https://developer.android.com/topic/libraries/support-library/features.html#material-design)
 
 - [Android Testing Support Library](https://developer.android.com/topic/libraries/testing-support-library/index.html)  / [Espresso](https://developer.android.com/training/testing/espresso/index.html)
+
+- [Google Maps API](https://developers.google.com/maps/)
